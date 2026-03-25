@@ -44,11 +44,6 @@ The proposed design is a wearable device that wraps around the calf and provides
 
 ---
 
-## 📁 Design Files
-
-The 3D model files are available in the `/design` folder.
-
----
 
 ## 🚧 Current Status
 
